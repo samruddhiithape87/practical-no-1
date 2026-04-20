@@ -1,11 +1,6 @@
-@@ -0,0 +1,10 @@
-def fibonacci(n):
-    if n <= 1:
-        return n
-    else:
-        return fibonacci(n-1) + fibonacci(n-2)
+m = float(input("Enter mass (kg): "))
+v = float(input("Enter velocity (m/s): "))
 
-n = int(input("Enter number: "))
+momentum = m * v
 
-for i in range(n):
-    print(fibonacci(i), end=" ")
+print("Momentum =", momentum)
